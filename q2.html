@@ -19,7 +19,7 @@
     <h1>The magic 8 ball</h1>
     <input type="text" id="question-input" placeholder="Ask a question..." /><br />
     <x-magic></x-magic>
-    
+
     <script>
         class Magic8Ball extends HTMLElement {
             connectedCallback() {
@@ -40,6 +40,11 @@
 
         customElements.define("x-magic", Magic8Ball);
     </script>
+
+    <footer>
+        <img src="Funny.png" alt="Funny Screenshot Of Result After Testing"
+            title="Getting Roasted By The Magic 8 Ball.😭" />
+    </footer>
 </body>
 
 </html>

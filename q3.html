@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Where's Rich?</title>
+
+    <script>
+        class CopyrightYear extends HTMLElement {
+            connectedCallback() {
+                const currentYear = new Date().getFullYear();
+                this.innerHTML = `&copy; Rich Hildred ${currentYear }. All rights reserved.`;
+            }
+        }
+
+        customElements.define('copyright-year', CopyrightYear);
+    </script>
+</head>
+
+<body>
+    <header>
+        <h1>Where In The World Is Rich?</h1>
+    </header>
+    <main>
+        <p>Rich Was Here!</p>
+    </main>
+    <footer>
+        <copyright-year></copyright-year>
+    </footer>
+</body>
+
+</html>

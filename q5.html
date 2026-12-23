@@ -3,10 +3,15 @@
 
 <head>
     <meta charset="UTF-8">
+
+    <!-- The viewport meta tag is used to control the layout on mobile browsers. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- The title of the document is displayed in the browser's title bar or tab. -->
     <title>Responsive Image</title>
 
     <style>
+        /* The CSS below ensures that images are responsive, meaning they will scale appropriately to fit the width of their container while maintaining their aspect ratio. */
         img {
             max-width: 100%;
             height: auto;
@@ -17,13 +22,15 @@
 
 <body>
     <main>
-        <h3>Responsive Image</h3>
+        <!-- The <picture> element allows for different images to be displayed based on the device's screen size or orientation. -->
+        <h1>Christmas & New Year Greetings</h3>
         <figure>
             <picture>
                 <source srcset="readmeimages/400x600.png" media="(orientation: portrait)">
-                <img src="readmeimages/728x200.png" />
+                <img src="ChiikawaChristmas.jpeg" alt="Chiikawa Christmas"
+                    title="Merry Christmas & Happy New Year!🎄🎉" />
             </picture>
-            <figcaption>responsive placeholder image</figcaption>
+            <figcaption>Merry Christmas & Happy New Year!🎄🎉</figcaption>
         </figure>
     </main>
 </body>
